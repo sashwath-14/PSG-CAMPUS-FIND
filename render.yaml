@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: psg-campus-find
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
